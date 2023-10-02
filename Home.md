@@ -1,4 +1,4 @@
-# SULSUL
+# SULSUL<img src="https://github.com/SULSUL-APP/Back-End/assets/35721370/cdb550b7-8f66-45f2-a063-b1fc03871a7f" align=left width=50>
 
 ## 기사내용 요약
 

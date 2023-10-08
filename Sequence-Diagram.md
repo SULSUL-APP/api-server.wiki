@@ -6,6 +6,8 @@
 
 ### 로그아웃
 
+<img width="761" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/9ffd3984-fd75-4830-8bf1-c6c2a7086fe8">
+
 ### 추가 회원가입
 
 ### 회원탈퇴

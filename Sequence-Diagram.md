@@ -10,6 +10,8 @@
 
 ### 추가 회원가입
 
+<img width="761" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/15a12768-c81e-4462-a38d-a711bd09eec6">
+
 ### 회원탈퇴
 
 ### AccessToken 재발급

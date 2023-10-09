@@ -54,19 +54,17 @@
 
 <img width="735" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/94faa77b-748e-4342-bd98-13f0aecd80c7">
 
-### 첨삭수락(강사)
-
-### 첨삭거절(강사)
-
 ### 진행중인 첨삭에 파일첨부(강사)
 
 <img width="880" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/01f22a1d-4b8f-475a-99f5-2646bd1c5793">
 
-### 첨삭완료(강사)
-
 ### 첨삭 리스트 조회(요청/거절/진행/완료)
 
 ### 첨삭 개별 조회(요청/거절/진행/완료)
+
+### 첨삭상태 변경처리 (수락/거절/완료)
+
+<img width="744" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/b694da9d-c6c1-4655-88fb-9eed1a58ea8f">
 
 ## 댓글
 

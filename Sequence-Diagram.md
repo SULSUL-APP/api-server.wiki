@@ -24,6 +24,8 @@
 
 ### 마이페이지 조회
 
+<img width="775" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/dd76c34e-7c69-448e-ba52-24df9e02d8fd">
+
 ### 마이페이지 수정
 
 ## 강사프로필

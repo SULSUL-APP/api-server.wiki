@@ -46,6 +46,8 @@
 
 ### 인문/자연 강사프로필 리스트 조회
 
+<img width="741" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/b317361d-40ac-429d-8e23-c3deaefbd903">
+
 ## 첨삭기능
 
 ### 첨삭요청(학생)

@@ -60,6 +60,8 @@
 
 ### 진행중인 첨삭에 파일첨부(강사)
 
+<img width="880" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/01f22a1d-4b8f-475a-99f5-2646bd1c5793">
+
 ### 첨삭완료(강사)
 
 ### 첨삭 리스트 조회(요청/거절/진행/완료)

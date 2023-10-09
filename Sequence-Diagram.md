@@ -81,3 +81,5 @@
 ### 첨삭에 리뷰 작성
 
 ### 첨삭에 작성된 모든 리뷰 조회
+
+<img width="738" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/92211fb3-613d-4ae5-a06d-cefcf28bc991">

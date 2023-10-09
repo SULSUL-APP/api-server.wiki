@@ -72,9 +72,9 @@
 
 ## 댓글
 
-### 첨삭에 작성된 모든 댓글 조회
-
 ### 첨삭에 댓글 작성
+
+<img width="737" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/0da6117a-ad3b-4a9f-83d2-366fc9fdc434">
 
 ## 리뷰
 

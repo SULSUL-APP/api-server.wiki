@@ -28,6 +28,8 @@
 
 ### 마이페이지 수정
 
+<img width="927" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/350122cc-b24b-4c86-871d-d4c41b47302d">
+
 ## 강사프로필
 
 ### 강사프로필 수정

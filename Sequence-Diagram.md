@@ -64,6 +64,8 @@
 
 ### 첨삭 개별 조회(요청/거절/진행/완료)
 
+<img width="760" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/157cada9-7512-4ae1-bb9a-714b0aacda5d">
+
 ### 첨삭상태 변경처리 (수락/거절/완료)
 
 <img width="744" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/b694da9d-c6c1-4655-88fb-9eed1a58ea8f">

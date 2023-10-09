@@ -14,6 +14,8 @@
 
 ### 회원탈퇴
 
+<img width="774" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/b23a439d-0100-4c23-b62a-dff53dcd0445">
+
 ### AccessToken 재발급
 
 - [마이페이지](#마이페이지)

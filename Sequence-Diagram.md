@@ -52,6 +52,8 @@
 
 ### 첨삭요청(학생)
 
+<img width="735" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/94faa77b-748e-4342-bd98-13f0aecd80c7">
+
 ### 첨삭수락(강사)
 
 ### 첨삭거절(강사)

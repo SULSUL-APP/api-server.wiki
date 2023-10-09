@@ -18,6 +18,8 @@
 
 ### AccessToken 재발급
 
+<img width="738" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/5e13330c-39ac-48a1-b6f5-39b66bf975b1">
+
 ## 마이페이지
 
 ### 마이페이지 조회

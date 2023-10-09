@@ -34,11 +34,11 @@
 
 ### 강사프로필 수정
 
-### 강사프로필 조회(id)
+### profileId에 해당하는 강사프로필 조회
 
 <img width="750" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/d3d19f0d-e63c-468a-b844-c13774cfd137">
 
-### 강사프로필 조회(강사)
+### 강사 자신의 강사프로필 조회
 
 <img width="926" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/81690951-90c6-4ee4-ae66-bfea3e48fd7d">
 

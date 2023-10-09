@@ -80,6 +80,8 @@
 
 ### 첨삭에 리뷰 작성
 
+<img width="733" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/0a5792bd-eef0-4462-ad12-ed925c93276b">
+
 ### 첨삭에 작성된 모든 리뷰 조회
 
 <img width="738" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/92211fb3-613d-4ae5-a06d-cefcf28bc991">

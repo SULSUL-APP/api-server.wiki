@@ -60,7 +60,7 @@
 
 ### 첨삭 리스트 조회(요청/거절/진행/완료)
 
-<img width="739" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/c35da2e6-0d90-495c-8325-47572e895f75">
+<img width="731" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/7caf75e4-7b35-4bf5-972b-1c6d06ef042c">
 
 ### 첨삭 개별 조회(요청/거절/진행/완료)
 

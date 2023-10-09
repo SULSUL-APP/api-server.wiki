@@ -36,6 +36,8 @@
 
 ### 강사프로필 조회(id)
 
+<img width="750" alt="image" src="https://github.com/SULSUL-APP/Back-End/assets/35721370/d3d19f0d-e63c-468a-b844-c13774cfd137">
+
 ### 강사프로필 조회(강사)
 
 ### 인문/자연 강사프로필 리스트 조회
